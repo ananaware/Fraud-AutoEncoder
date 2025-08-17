@@ -1,0 +1,18 @@
+# --- Python / build junk ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual environments ---
+.venv/
+.venv*/
+
+# --- Local data (large / licensed) ---
+data/creditcard.csv
+data/*.npy
+
+# --- OS / editor files ---
+.DS_Store
+.vscode/
+.idea/
